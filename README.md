@@ -68,7 +68,7 @@ This is the tone throughout: **useful, careful, and transparent** rather than br
 
 **Summary Results (cards)**
 ![Results 1](assets/jm-sum-results.png)
-<!-- ![Results 2](assets/jm-sum-results-2.png) -->
+![Results 2](assets/jm-sum-results-2.png)
 
 **Extracted Figures & Tables**
 ![Figure 1](assets/jm-sum-fig1.png)
